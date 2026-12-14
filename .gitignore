@@ -1,0 +1,8 @@
+flatpak/repo/
+flatpak/build/
+.flatpak-builder/
+build*/
+dist/
+instalador_linux/
+.qtcreator/
+CMakeLists.txt.user

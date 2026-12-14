@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PaginaPainel</class>
+ <widget class="QWidget" name="PaginaPainel">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <layout class="QVBoxLayout" name="layoutRaizPainel">
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <item>
+    <widget class="QScrollArea" name="scrollArea">
+     <property name="frameShape">
+      <enum>QFrame::NoFrame</enum>
+     </property>
+     <property name="widgetResizable">
+      <bool>true</bool>
+     </property>
+     <widget class="QWidget" name="scrollAreaWidgetContents">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>800</width>
+        <height>600</height>
+       </rect>
+      </property>
+      <layout class="QVBoxLayout" name="layout16" stretch="0,0,1">
+       <item>
+        <widget class="QLabel" name="tituloPagina">
+         <property name="text">
+          <string>Painel geral</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QGridLayout" name="gradeCards">
+         <property name="spacing">
+          <number>12</number>
+         </property>
+         <item row="0" column="0">
+          <widget class="QFrame" name="card0">
+           <property name="estilo" stdset="0">
+            <string>card</string>
+           </property>
+           <layout class="QVBoxLayout" name="layout8">
+            <item>
+             <widget class="QLabel" name="cardTitulo0">
+              <property name="text">
+               <string>Imóveis cadastrados</string>
+              </property>
+              <property name="estilo" stdset="0">
+               <string>cardTitulo</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="cardValor0">
+              <property name="text">
+               <string>0</string>
+              </property>
+              <property name="estilo" stdset="0">
+               <string>cardValor</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QFrame" name="card1">
+           <property name="estilo" stdset="0">
+            <string>card</string>
+           </property>
+           <layout class="QVBoxLayout" name="layout9">
+            <item>
+             <widget class="QLabel" name="cardTitulo1">
+              <property name="text">
+               <string>Clientes</string>
+              </property>
+              <property name="estilo" stdset="0">
+               <string>cardTitulo</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="cardValor1">
+              <property name="text">
+               <string>0</string>
+              </property>
+              <property name="estilo" stdset="0">
+               <string>cardValor</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QFrame" name="card2">
+           <property name="estilo" stdset="0">
+            <string>card</string>
+           </property>
+           <layout class="QVBoxLayout" name="layout10">
+            <item>
+             <widget class="QLabel" name="cardTitulo2">
+              <property name="text">
+               <string>Reservas ativas</string>
+              </property>
+              <property name="estilo" stdset="0">
+               <string>cardTitulo</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="cardValor2">
+              <property name="text">
+               <string>0</string>
+              </property>
+              <property name="estilo" stdset="0">
+               <string>cardValor</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QFrame" name="card3">
+           <property name="estilo" stdset="0">
+            <string>card</string>
+           </property>
+           <layout class="QVBoxLayout" name="layout11">
+            <item>
+             <widget class="QLabel" name="cardTitulo3">
+              <property name="text">
+               <string>Receita bruta do mês</string>
+              </property>
+              <property name="estilo" stdset="0">
+               <string>cardTitulo</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="cardValor3">
+              <property name="text">
+               <string>R$ 0,00</string>
+              </property>
+              <property name="estilo" stdset="0">
+               <string>cardValor</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+         <item row="1" column="1">
+          <widget class="QFrame" name="card4">
+           <property name="estilo" stdset="0">
+            <string>card</string>
+           </property>
+           <layout class="QVBoxLayout" name="layout12">
+            <item>
+             <widget class="QLabel" name="cardTitulo4">
+              <property name="text">
+               <string>Ocupação do mês</string>
+              </property>
+              <property name="estilo" stdset="0">
+               <string>cardTitulo</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="cardValor4">
+              <property name="text">
+               <string>0%</string>
+              </property>
+              <property name="estilo" stdset="0">
+               <string>cardValor</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+         <item row="1" column="2">
+          <widget class="QFrame" name="card5">
+           <property name="estilo" stdset="0">
+            <string>card</string>
+           </property>
+           <layout class="QVBoxLayout" name="layout13">
+            <item>
+             <widget class="QLabel" name="cardTitulo5">
+              <property name="text">
+               <string>Receita líquida do mês</string>
+              </property>
+              <property name="estilo" stdset="0">
+               <string>cardTitulo</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="cardValor5">
+              <property name="text">
+               <string>R$ 0,00</string>
+              </property>
+              <property name="estilo" stdset="0">
+               <string>cardValor</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="layoutListas">
+         <item>
+          <widget class="QGroupBox" name="grupoCheckIn">
+           <property name="title">
+            <string>📥 Próximos check-ins</string>
+           </property>
+           <layout class="QVBoxLayout" name="layout14">
+            <item>
+             <widget class="QListWidget" name="listaCheckIn"/>
+            </item>
+           </layout>
+          </widget>
+         </item>
+         <item>
+          <widget class="QGroupBox" name="grupoCheckOut">
+           <property name="title">
+            <string>📤 Próximos check-outs</string>
+           </property>
+           <layout class="QVBoxLayout" name="layout15">
+            <item>
+             <widget class="QListWidget" name="listaCheckOut"/>
+            </item>
+           </layout>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

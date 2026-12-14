@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/assets">
+    <file alias="logo_gestor.svg">assets/logo_gestor.svg</file>
+    <file alias="menu_calendario.svg">assets/menu_calendario.svg</file>
+    <file alias="menu_clientes.svg">assets/menu_clientes.svg</file>
+    <file alias="menu_sair.svg">assets/menu_sair.svg</file>
+  </qresource>
+</RCC>

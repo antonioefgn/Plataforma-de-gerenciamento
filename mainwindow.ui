@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1180</width>
+    <height>760</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>560</width>
+    <height>520</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Gestor de Imóveis</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="layout46" stretch="0,1">
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QFrame" name="menuLateral">
+      <layout class="QVBoxLayout" name="layout45">
+       <property name="leftMargin">
+        <number>8</number>
+       </property>
+       <property name="topMargin">
+        <number>12</number>
+       </property>
+       <property name="rightMargin">
+        <number>8</number>
+       </property>
+       <property name="bottomMargin">
+        <number>12</number>
+       </property>
+       <property name="spacing">
+        <number>6</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="logoMenu">
+         <property name="text">
+          <string>🏠 Gestor</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer name="spacer43">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeType">
+          <enum>QSizePolicy::Fixed</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>8</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnPainel">
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+         <property name="estilo" stdset="0">
+          <string>menu</string>
+         </property>
+         <property name="cursor">
+          <cursorShape>PointingHandCursor</cursorShape>
+         </property>
+         <attribute name="buttonGroup">
+          <string notr="true">grupoMenu</string>
+         </attribute>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnImoveis">
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+         <property name="estilo" stdset="0">
+          <string>menu</string>
+         </property>
+         <property name="cursor">
+          <cursorShape>PointingHandCursor</cursorShape>
+         </property>
+         <attribute name="buttonGroup">
+          <string notr="true">grupoMenu</string>
+         </attribute>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnCalendario">
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+         <property name="estilo" stdset="0">
+          <string>menu</string>
+         </property>
+         <property name="cursor">
+          <cursorShape>PointingHandCursor</cursorShape>
+         </property>
+         <attribute name="buttonGroup">
+          <string notr="true">grupoMenu</string>
+         </attribute>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnClientes">
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+         <property name="estilo" stdset="0">
+          <string>menu</string>
+         </property>
+         <property name="cursor">
+          <cursorShape>PointingHandCursor</cursorShape>
+         </property>
+         <attribute name="buttonGroup">
+          <string notr="true">grupoMenu</string>
+         </attribute>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnRelatorios">
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+         <property name="estilo" stdset="0">
+          <string>menu</string>
+         </property>
+         <property name="cursor">
+          <cursorShape>PointingHandCursor</cursorShape>
+         </property>
+         <attribute name="buttonGroup">
+          <string notr="true">grupoMenu</string>
+         </attribute>
+        </widget>
+       </item>
+       <item>
+        <spacer name="spacer44">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>40</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnSair">
+         <property name="estilo" stdset="0">
+          <string>menuSec</string>
+         </property>
+         <property name="cursor">
+          <cursorShape>PointingHandCursor</cursorShape>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QStackedWidget" name="paginas">
+      <widget class="PaginaPainel" name="paginaPainel"/>
+      <widget class="PaginaImoveis" name="paginaImoveis"/>
+      <widget class="PaginaReservas" name="paginaReservas"/>
+      <widget class="PaginaClientes" name="paginaClientes"/>
+      <widget class="PaginaRelatorios" name="paginaRelatorios"/>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>PaginaPainel</class>
+   <extends>QWidget</extends>
+   <header>paginapainel.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>PaginaImoveis</class>
+   <extends>QWidget</extends>
+   <header>paginaimoveis.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>PaginaReservas</class>
+   <extends>QWidget</extends>
+   <header>paginareservas.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>PaginaClientes</class>
+   <extends>QWidget</extends>
+   <header>paginaclientes.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>PaginaRelatorios</class>
+   <extends>QWidget</extends>
+   <header>paginarelatorios.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+ <buttongroups>
+  <buttongroup name="grupoMenu"/>
+ </buttongroups>
+</ui>

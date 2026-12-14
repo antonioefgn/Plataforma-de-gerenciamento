@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Gestor de Imóveis
+Comment=Gerencie imóveis, hóspedes e reservas
+Exec=GestorImoveis
+Icon=gestorimoveis
+Terminal=false
+Categories=Office;Utility;
+StartupNotify=true

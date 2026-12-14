@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>br.com.Gadelha.GestorImoveis</id>
+  <name>Gestor de Imóveis</name>
+  <summary>Gerenciamento de imóveis, hóspedes e reservas</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-Proprietary</project_license>
+  <description>
+    <p>Aplicação desktop para cadastrar imóveis, hóspedes e reservas, acompanhar calendário de ocupação e gerar relatórios financeiros.</p>
+  </description>
+  <launchable type="desktop-id">br.com.Gadelha.GestorImoveis.desktop</launchable>
+  <provides>
+    <binary>GestorImoveis</binary>
+  </provides>
+  <releases>
+    <release version="1.1.0" date="2026-12-14"/>
+  </releases>
+</component>

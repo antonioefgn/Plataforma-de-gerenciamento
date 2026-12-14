@@ -1,0 +1,27 @@
+app-id: br.com.Gadelha.GestorImoveis
+runtime: org.kde.Platform
+runtime-version: '6.11'
+sdk: org.kde.Sdk
+command: GestorImoveis
+
+# Permissões mínimas para uma aplicação gráfica e para importar/exportar
+# planilhas e fotos escolhidas pelo usuário.
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+  - --talk-name=org.freedesktop.portal.Desktop
+  - --filesystem=xdg-documents
+  - --filesystem=xdg-download:ro
+
+modules:
+  - name: gestor-imoveis
+    buildsystem: cmake-ninja
+    config-opts:
+      - -DCMAKE_BUILD_TYPE=Release
+      - -DCMAKE_INSTALL_PREFIX=/app
+      - -DFLATPAK=ON
+    sources:
+      - type: dir
+        path: ..
